@@ -1,0 +1,1 @@
+var e={cream:`#e4dcc6`,ink:`#22201c`,lower:.46,upper:.5,serif:!0,code:!0,cove:0xfff6e2},t=3.3,n=4.15,r=e=>Math.abs(e)<3?3.42+.3*(e/3)**2:t,i=3.4;export{n as a,i,t as n,e as r,r as t};
