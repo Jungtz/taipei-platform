@@ -1,0 +1,1 @@
+var e=9.2,t=3.4,n={eaveTip:e,eaveY:t,ridgeY:7.2,roofLine:n=>t+3.8000000000000003*Math.max(0,1-Math.abs(n)/e)**1.1};export{n as t};

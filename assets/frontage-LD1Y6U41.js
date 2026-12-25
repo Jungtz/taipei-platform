@@ -1,0 +1,1 @@
+function e(e,t){return e.flatMap(([e,n,r],i)=>{let a=Math.max(1,Math.round((r-n)/11)),o=(r-n)/a;return Array.from({length:a},(r,a)=>{let s=(a*7+i*5)%4;return[e*(t+s*.35),n+(a+.5)*o,o-.3,12+s,e*-90,4+(a*3+i)%5%2,`s`]})})}export{e as t};

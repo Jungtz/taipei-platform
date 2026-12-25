@@ -1,0 +1,1 @@
+function e(e,t,n={}){return e.userData.ruin=t,Object.assign(e.userData,n),e}function t(e,t){let n=[];return e.traverse(e=>{e.userData.ruin===t&&n.push(e)}),n}export{t as n,e as t};

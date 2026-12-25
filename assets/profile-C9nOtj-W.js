@@ -1,0 +1,1 @@
+var e={cream:`#e4dcc8`,ink:`#22201c`,lower:.48,upper:.56,serif:!0},t=2.35,n=e=>{let n=Math.abs(e);return n<2.35?3.42+.42*Math.cos(n/t*Math.PI/2):3.62-(n-t)*.12};export{n,e as r,t};

@@ -1,0 +1,1 @@
+import{t as e}from"./profile-BIrG3ypI.js";var t=e(9.5,3.7,7.6);export{t};

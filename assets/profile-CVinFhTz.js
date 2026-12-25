@@ -1,0 +1,1 @@
+var e=1.7,t=3.55,n=2.76,r=3.42,i=-2.7,a=3.78,o=.9,s=5.9,c=4.5,l=3.9,u={from:-14,to:23},d={from:4,to:12,base:4.45,floor:5.1,top:7.9},f={from:64.7,to:70.4},p=7.7,m={wallX:e,ceilingY:t,bandLow:n,bandHigh:r,eaveTip:i,eaveY:a,ridgeX:o,ridgeY:s,backTip:c,backY:l};export{i as a,f as c,p as d,e as f,t as i,o as l,n,a as o,d as r,u as s,c as t,m as u};

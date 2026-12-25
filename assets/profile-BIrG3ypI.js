@@ -1,0 +1,1 @@
+function e(e,t,n){return{eaveTip:e,eaveY:t,ridgeY:n,roofLine:r=>t+(n-t)*Math.max(0,1-Math.abs(r)/e)**1.6}}export{e as t};

@@ -1,0 +1,1 @@
+var e=8.1,t=3.5,n={eaveTip:e,eaveY:t,ridgeY:6.3,roofLine:n=>t+2.8*(.5+.5*Math.cos(Math.PI*Math.min(1,Math.abs(n)/e)))};export{n as t};
