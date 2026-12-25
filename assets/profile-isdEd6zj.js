@@ -1,0 +1,1 @@
+var e={cream:`#e2dcb6`,ink:`#22201c`,lower:.46,upper:.5,serif:!1,code:!0,cove:!1},t=3.3,n=()=>t,r=3.4,i=(e,t)=>1.95+.3*Math.sin(t*.21+(e>0?0:2.1))+.15*Math.sin(t*.53+e),a=e=>.55*Math.sin(e*.17+.6),o=e=>.75+.3*Math.sin(e*.29+1.4);export{r as a,i,t as n,a as o,e as r,o as s,n as t};
