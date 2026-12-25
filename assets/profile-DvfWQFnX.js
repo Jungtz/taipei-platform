@@ -1,0 +1,1 @@
+var e={cream:`#d8d4c6`,ink:`#22201c`,lower:.46,upper:.56,serif:!0,code:!0,cove:!1},t=3.25,n=()=>t,r={radius:.7,zs:[64.8,56.7,48.3,39.6,31.3,22.9,14.5,6,-6,-14.5,-22.7,-31.2,-38.8,-47.9,-56.3,-64.8]};export{e as i,r as n,t as r,n as t};
