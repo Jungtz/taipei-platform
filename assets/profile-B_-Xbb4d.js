@@ -1,1 +1,0 @@
-var e=40.3,t={span:[-36,-7.4],inner:1.9,outer:7.9,floor:4.2,upperTo:-24.4,spring:7,rise:1.3},n=[-33.5,-29],r={x:[3.2,6.4],z:[-40.2,-37.2]},i=-.15,a=[-27.6,27.2];export{r as a,t as i,a as n,i as o,e as r,n as t};
