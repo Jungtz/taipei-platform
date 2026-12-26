@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./risers-CoYQWd1V.js";var n=3.2,r=2.78,i=[-25,11].map((e,t)=>({x:0,z:e,direction:1,lanes:[`escalator`,`stairs`,`escalator`],stairWidth:1.8,escalatorWidth:1.68,back:[-15.2,20.6][t]})),a=e(i[0])/2,o=i.map(e=>t(e,n)),s={x:0,z:[-2.2,1.4],half:1.55};export{i as a,s as i,n,o,a as r,r as t};
