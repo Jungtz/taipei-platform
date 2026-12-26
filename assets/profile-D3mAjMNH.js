@@ -1,0 +1,1 @@
+var e=[-41.6,41.6],t=5.2,n=[[-27.8,-10.4],[15.1,32.5]],r=2.95,i=[-11,21],a=[-46.4,46.4],o=e=>4.5+2.9*Math.sqrt(Math.max(0,1-(e/5.35)**2)),s=e=>5.3+2.6*Math.sqrt(Math.max(0,1-(e/6.9)**2));export{s as a,n as c,a as i,t as n,o,i as r,r as s,e as t};

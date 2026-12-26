@@ -1,0 +1,1 @@
+import{t as e}from"./assemble-DAwg2lDA.js";import{t}from"./profile-DM5Tv-ZL.js";var n=n=>e(n,t);export{n as buildCanopy};
