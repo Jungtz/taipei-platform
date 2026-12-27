@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-Ck-S9baK.js";import{t}from"./profile-CUTq-_Mw.js";var n=n=>e(n,t,`国父紀念館　국부기념관`);export{n as buildFixtures};
