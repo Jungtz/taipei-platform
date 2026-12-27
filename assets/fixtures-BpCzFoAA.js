@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-0thz-bDR.js";import{t}from"./profile-jQeJZKyg.js";var n=n=>e(n,t,`市政府　시정부`);export{n as buildFixtures};

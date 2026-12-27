@@ -1,0 +1,1 @@
+import{n as e,t}from"./bridged-C44dwU0s.js";var n={...e,near:{...t,hall:{z:[-8.5,8.3],reach:13},ways:[{z:-6.8,u:1.5,arrow:`→`,kind:`exit`},{z:6.5,u:1.2,arrow:`→`,kind:`exit`},...t.ways.slice(1)]},far:{...t,benches:[6.2]},legAt:1.6,exits:`1`};export{n as t};
