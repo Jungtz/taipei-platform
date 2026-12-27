@@ -1,1 +1,0 @@
-import{t as e}from"./config-Bg7Ye60o.js";var t={...e,code:`BL11`,twin:`G12`,start:{x:4.5,z:-36,yaw:3.24,pitch:.04}};export{t as station};

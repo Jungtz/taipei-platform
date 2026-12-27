@@ -1,1 +1,0 @@
-import{t as e}from"./config-BOmBdJp0.js";var t={...e,code:`O06`,twin:`R07`,start:{x:-4.7,z:47,yaw:.05,pitch:0}};export{t as station};

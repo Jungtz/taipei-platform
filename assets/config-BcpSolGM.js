@@ -1,1 +1,0 @@
-import{t as e}from"./config-Ce3u12x7.js";var t={...e,code:`O05`,twin:`G09`,start:{x:-2.5,z:-19,yaw:-2.88,pitch:.1}};export{t as station};

@@ -1,1 +1,0 @@
-import{t as e}from"./config-CfuCtTMW.js";var t={...e,code:`G10`,twin:`R08`,start:{x:5.2,z:-28,yaw:3.32,pitch:.05}};export{t as station};
