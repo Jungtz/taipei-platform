@@ -1,0 +1,1 @@
+var e={cream:`#e2d8bd`,ink:`#22201c`,lower:.48,upper:.57,serif:!0,code:!0,cove:0xfffaf0,wide:!0,frame:3354151};export{e as t};

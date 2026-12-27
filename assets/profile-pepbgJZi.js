@@ -1,0 +1,1 @@
+var e=3.6,t=3.72,n=4.12,r=4.3,i={vault:2.3,panel:3.95,slat:4.75},a=t=>e+.52*(1-(t/i.vault)**2),o=t=>Math.abs(t)<i.vault?a(t):e,s=(e=0)=>Array.from({length:25},(t,n)=>{let r=i.vault*(n/12-1);return[r,a(r)+e]});export{e as a,a as c,n as i,i as n,t as o,o as r,r as s,s as t};

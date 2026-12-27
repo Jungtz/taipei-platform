@@ -1,0 +1,1 @@
+var e=3.9,t=3.97,n=4.2,r={middle:1.05,inner:2.4,outer:4.3,edge:4.88},i=n=>{let i=Math.abs(n);return i<r.middle||i>r.inner&&i<r.outer?e:t};export{n as a,t as i,i as n,e as r,r as t};

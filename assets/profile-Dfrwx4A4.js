@@ -1,0 +1,1 @@
+var e=3.42,t=()=>e;export{e as n,t};
