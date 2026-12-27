@@ -1,0 +1,1 @@
+import{t as e}from"./layout-CHzmr_Sl.js";var t={gate:4.5,climbs:[e(-45.9,1,[`escalator`,`escalator`],-32.4),e(-22.5,1,[`stairs`],-15.4),e(24.2,-1,[`stairs`],17.1),e(47.4,-1,[`escalator`,`escalator`],34)],rooms:[{z:[-1.6,5.3],half:2,door:1,white:!0}],ends:{south:-65.6,north:67.3},racks:[-28.8,30.3]},n=[-60.4,-57.4,-54.6,56.4,59.3,62.1];export{t as n,n as t};

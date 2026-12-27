@@ -1,1 +1,0 @@
-import{n as e}from"./assemble-DqrNU4Js.js";import{t}from"./profile-CoNfdARh.js";var n=n=>e(n,t);export{n as buildFixtures};
