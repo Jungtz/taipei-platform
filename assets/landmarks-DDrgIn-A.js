@@ -1,0 +1,1 @@
+import{n as e,t}from"./street-hvppIptq.js";import{r as n}from"./offices-6x1GJx-c.js";import{n as r,r as i}from"./frontage-CSYsqK44.js";function a(a){n(a,i,r),t(a,{x:[-40,-17.2],z:[2,52],top:8.5,link:{x:[-17.2,-6],z:[2.2,11.2]},name:`頭前庄站`,en:`TOUQIANZHUANG`,skin:0xc3c2bc,door:{x:-28,face:-1}}),e(a,29.5,-5.4,14)}export{a as buildLandmarks};

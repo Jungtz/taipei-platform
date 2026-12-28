@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-D-y9KhzR.js";import{t}from"./profile-CB03qhGA.js";var n=n=>e(n,t,`永寧　융닝`);export{n as buildFixtures};
