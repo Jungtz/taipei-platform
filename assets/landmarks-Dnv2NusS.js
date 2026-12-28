@@ -1,0 +1,1 @@
+import{t as e}from"./street-2w9ePc4N.js";import{r as t}from"./offices-B2kjTQz4.js";import{n,r}from"./frontage-DF6-AlZj.js";function i(i){t(i,r,n),e(i,{x:[-34,-11.4],z:[-21,58],top:3.4,name:`橋和站`,en:`QIAOHE`,skin:0xd6d1c6,door:{x:-24,face:-1}})}export{i as buildLandmarks};
