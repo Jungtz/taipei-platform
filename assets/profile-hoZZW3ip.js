@@ -1,1 +1,0 @@
-var e=4.19,t=[-40.5,40.5],n={grid:3.32,nave:1.95,crown:4.7,floor:5.4},r=[{u:-.25,foot:32.4,dir:-1,lanes:[`escalator`,`escalator`],stairWidth:0,escalatorWidth:1.6},{u:0,foot:6.8,dir:-1,lanes:[`stairs`],stairWidth:2.3},{u:.15,foot:-31,dir:-1,lanes:[`escalator`,`escalator`],stairWidth:0,escalatorWidth:1.6}],i={x:.3,z:-24.4,width:2.7,depth:1.9};export{i as a,n as i,t as n,r,e as t};
