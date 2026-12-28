@@ -1,0 +1,1 @@
+var e={code:`Y`,color:`#ffd400`,zh:`環狀線`,en:`Circular Line`},t={code:`O`,color:`#f0a01e`,zh:`中和新蘆線`,en:`Zhonghe-Xinlu Line`};export{t as n,e as t};
