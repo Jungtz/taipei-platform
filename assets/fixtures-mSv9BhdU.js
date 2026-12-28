@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-uH85z4U2.js";import{t}from"./profile-Dy3Zy2W_.js";var n=n=>e(n,t,`忠孝敦化　중샤오둔화`);export{n as buildFixtures};
