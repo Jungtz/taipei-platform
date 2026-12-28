@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-e0luAS2l.js";import{t}from"./profile-C4JAOqv4.js";var n=n=>e(n,t,`龍山寺　룽산쓰`);export{n as buildFixtures};

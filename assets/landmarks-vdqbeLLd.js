@@ -1,1 +1,0 @@
-import{n as e,t}from"./street-CC0M1Ip8.js";import{r as n}from"./offices-Ctf1w-Wr.js";import{n as r,r as i}from"./frontage-Bktvuvxz.js";function a(a){n(a,i,r),t(a,{x:[18.4,44],z:[-16,13],top:9.5,link:{x:[5.4,18.4],z:[-8.9,8.7]},name:`景平站`,en:`JINGPING`,skin:9407881,door:{x:30,face:1}});for(let t of[-1,1])e(a,-5.45+t*7.4,-8.2,8)}export{a as buildLandmarks};
