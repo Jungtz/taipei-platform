@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-ClXXg3sJ.js";import{i as t,n,r}from"./parts-DLK9ngjO.js";import{n as i}from"./profile-BtYBHuiU.js";var a=t(0xb9bcbb,.3,.5),o=t(6251107,.5,.3);function s(t){e(t,i,null);for(let e of[-57.5,52.9]){r(t,a,0,.43,e,.9,.06,2.2);for(let n of[-.8,.8])r(t,o,0,.2,e+n,.7,.4,.08);n(0,e,1,2.3,.6)}}export{s as buildFixtures};

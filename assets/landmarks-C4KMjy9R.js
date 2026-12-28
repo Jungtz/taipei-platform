@@ -1,1 +1,0 @@
-import{t as e}from"./street-Dt321Tb7.js";import{r as t}from"./offices-BC1Fyvlh.js";import{n,r}from"./frontage-BhXWu1MH.js";function i(i){t(i,r,n),e(i,{x:[16.4,58],z:[-8,48],top:6.5,link:{x:[5.4,16.4],z:[-3.9,10.3]},name:`板新站`,en:`BANXIN`,skin:0xb5ada1,door:{x:28,face:-1}})}export{i as buildLandmarks};

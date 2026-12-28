@@ -1,0 +1,1 @@
+import{t as e}from"./street-Gfu_wQ2q.js";import{r as t}from"./offices-Cbf1Qa_s.js";import{n,r}from"./frontage-C860sZd7.js";function i(i){t(i,r,n),e(i,{x:[-34,-16.8],z:[-1,34],top:9,name:`中原站`,en:`ZHONGYUAN`,skin:0xd3cfc5,door:{x:-26,face:-1}})}export{i as buildLandmarks};
