@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-uH85z4U2.js";import{t}from"./profile-l7Wv_6Hw.js";var n=n=>e(n,t,`板橋　반차오`);export{n as buildFixtures};

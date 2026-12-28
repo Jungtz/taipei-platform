@@ -1,0 +1,1 @@
+import{t as e}from"./street-IyboVW-Z.js";import{r as t}from"./offices-BAvP2v_x.js";import{n,r}from"./frontage-BIJUg7k5.js";function i(i){t(i,r,n),e(i,{x:[-41,-17.2],z:[-32,9.6],top:9,link:{x:[-17.2,-6],z:[-2.8,9.6]},name:`幸福站`,en:`XINGFU`,skin:0xd6d5d0,door:{x:-27,face:-1}})}export{i as buildLandmarks};
