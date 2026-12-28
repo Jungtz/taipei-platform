@@ -1,1 +1,0 @@
-import{n as e}from"./assemble-BG_U_QR2.js";import{t}from"./profile-R3ZHO-cr.js";var n=n=>e(n,t);export{n as buildFixtures};
