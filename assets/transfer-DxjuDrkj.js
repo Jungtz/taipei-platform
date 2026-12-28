@@ -1,0 +1,1 @@
+var e={rise:10,count:61,lanes:3,pitch:1.66,step:1.02,half:2.75,headroom:2.95},t=e.count*.3,n={foot:25.75+t,centre:14,base:5-e.rise,direction:-1,axis:`x`},r={foot:-80,centre:0,direction:-1};export{e as i,r as n,t as r,n as t};
