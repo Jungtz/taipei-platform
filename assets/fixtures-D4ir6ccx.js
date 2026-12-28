@@ -1,1 +1,0 @@
-import{n as e}from"./assemble-COF2_WiI.js";import{t}from"./profile-BzoVqQ5n.js";var n=n=>e(n,t);export{n as buildFixtures};
