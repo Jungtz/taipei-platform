@@ -1,0 +1,1 @@
+import{a as e}from"./fixtures-BzMC0yU7.js";import{C as t}from"./dimensions-BhCsi9i7.js";import{n}from"./profile-CHNX2aTV.js";function r(r){let i={ends:n.ends,exits:n.exits,bare:!0};e(r,i,n.near,{px:0,out:1,heading:-1,k:0}),e(r,i,n.far,{px:t,out:-1,heading:1,k:1})}export{r as buildFixtures};
