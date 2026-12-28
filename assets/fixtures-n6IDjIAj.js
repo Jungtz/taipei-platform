@@ -1,1 +1,0 @@
-import{i as e}from"./fixtures-BF3SC8Fr.js";import{t}from"./profile-BTpyRpf4.js";var n=n=>e(n,t);export{n as buildFixtures};

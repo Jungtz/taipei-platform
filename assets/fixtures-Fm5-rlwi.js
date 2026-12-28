@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-Ck-S9baK.js";import{t}from"./profile-D05Y11fO.js";var n=n=>e(n,t,`南港　난강`);export{n as buildFixtures};
