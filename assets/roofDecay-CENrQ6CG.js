@@ -1,1 +1,0 @@
-import{t as e}from"./decay-DRb_bhDF.js";import{t}from"./profile-Ddc0jkYf.js";var{damageRoof:n,roofHoles:r,roofMargin:i,eaveOpen:a,vines:o,debris:s,buried:c}=e(t,[{x:.4,z:-8.8,rx:3.6,rz:5.6},{x:-3.6,z:41,rx:3.2,rz:5,through:!0},{x:3,z:-51,rx:2.6,rz:5,through:!0}],60606);export{c as buried,n as damageRoof,s as debris,a as eaveOpen,r as roofHoles,i as roofMargin,o as vines};
