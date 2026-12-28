@@ -1,0 +1,1 @@
+var e={level:1.155,rise:2.97,ceiling:3.72,half:1.5},t=({top:e,direction:t,half:n,length:r})=>({x0:-n,x1:n,z0:Math.min(e,e+t*r),z1:Math.max(e,e+t*r)});export{e as n,t};

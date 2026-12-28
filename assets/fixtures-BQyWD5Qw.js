@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-D8Q6wO17.js";import{t}from"./profile-Ddc0jkYf.js";var n=n=>e(n,t,`永春　융춘`);export{n as buildFixtures};
