@@ -1,1 +1,0 @@
-import{n as e}from"./assemble-DohmCI9O.js";import{t}from"./profile-CM8ava56.js";var n=n=>e(n,t);export{n as buildFixtures};
