@@ -1,1 +1,0 @@
-import{i as e}from"./parts-DLK9ngjO.js";import{d as t}from"./parts-s6td9pzl.js";var n={side:e(0xcfcdc8,.4,.4),tread:e(7829114,.7),pane:t,balustrade:`glass`};export{n as t};

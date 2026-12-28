@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-CSDZ1Ub0.js";import{t}from"./profile-D1KKjEOV.js";var n=n=>e(n,t,`善導寺　산다오쓰`);export{n as buildFixtures};
