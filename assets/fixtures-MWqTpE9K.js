@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-B56be9QK.js";import{t}from"./profile-BO9Z_BEE.js";var n=n=>e(n,t,`江子翠　장쯔추이`);export{n as buildFixtures};
