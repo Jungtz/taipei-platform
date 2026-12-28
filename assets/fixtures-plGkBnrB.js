@@ -1,0 +1,1 @@
+import{n as e}from"./stacked-BaajdZ_v.js";import{t}from"./profile-1_iWuwyI.js";var n=n=>e(n,t);export{n as buildFixtures};

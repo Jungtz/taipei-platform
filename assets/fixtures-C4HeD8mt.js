@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-CXaHKaDi.js";import{t}from"./profile-DOLDmQnJ.js";var n=n=>e(n,t,`土城　투청`);export{n as buildFixtures};
