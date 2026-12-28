@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-Bgg6_5ZH.js";import{s as t}from"./naveFittings-CWzR7J1K.js";import{i as n}from"./profile-BIXnsqrW.js";function r(r){e(r,{...n,open:{...n.open,z:[-46.5,46.5]}},null),t(r,n.edge-.3,3.5,[-54,-30,30,54].flatMap((e,t)=>[{side:-1,z:e,face:t%2?1:-1},{side:1,z:e+3,face:t%2?-1:1}]))}export{r as buildFixtures};

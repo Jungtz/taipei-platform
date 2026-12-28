@@ -1,0 +1,1 @@
+import{t as e}from"./assemble-CYJ-3_Cu.js";import{t}from"./profile-CoNfdARh.js";var n=n=>e(n,t);export{n as buildCanopy};
