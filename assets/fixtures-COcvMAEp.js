@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-BNQsM_Bp.js";import{t}from"./profile-DdT2SZTz.js";var n=n=>e(n,t,`忠孝復興　중샤오푸싱`);export{n as buildFixtures};
