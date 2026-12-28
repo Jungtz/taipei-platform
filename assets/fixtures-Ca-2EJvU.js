@@ -1,0 +1,1 @@
+import{n as e}from"./assemble-D97drH5m.js";import{t}from"./profile-CvQj9mVN.js";var n=n=>e(n,t);export{n as buildFixtures};
