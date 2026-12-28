@@ -1,1 +1,0 @@
-import{t as e}from"./fittings-D-y9KhzR.js";import{t}from"./profile-Dgcj4rVc.js";var n=n=>e(n,t,`海山　하이산`);export{n as buildFixtures};

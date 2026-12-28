@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-C2QG3UFp.js";import{t}from"./profile-CX3gb37R.js";var n=n=>e(n,t,`後山埤　허우산피`);export{n as buildFixtures};

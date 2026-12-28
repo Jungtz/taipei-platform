@@ -1,1 +1,0 @@
-import{n as e}from"./crossing-CHgx9hGz.js";import{t}from"./profile-B1qEg5kO.js";var n=n=>e(n,t);export{n as buildCanopy};
