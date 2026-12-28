@@ -1,0 +1,1 @@
+import{a as e,n as t,r as n}from"./assemble-XCRukE7x.js";import{r}from"./hall-Bq4mPeGw.js";import{t as i}from"./profile-Dq60AX7w.js";function a(a){t(a,i);let o=n(a);for(let t of o)e(t,2.35,-19.4,!1);r(o[1].g,-6.8,6,5,1)}export{a as buildFixtures};

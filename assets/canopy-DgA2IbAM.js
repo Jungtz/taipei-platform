@@ -1,1 +1,0 @@
-import{t as e}from"./assemble-gzjA45mY.js";import{t}from"./profile-iP45-3KT.js";var n=n=>e(n,t);export{n as buildCanopy};
