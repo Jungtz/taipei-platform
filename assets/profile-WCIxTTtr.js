@@ -1,1 +1,0 @@
-import{p as e,r as t}from"./transfer-7OAxmCxh.js";var n=4.19,r=[-40.5,40.5],i={grid:3.32,nave:1.95,crown:4.7,floor:5.4},a=[{u:0,foot:6.8,dir:-1,lanes:[`stairs`],stairWidth:2.3}],o=[e,t].map(({foot:e,centre:t})=>({u:t,foot:e,dir:-1,lanes:[`escalator`,`escalator`],stairWidth:0,escalatorWidth:1.6})),s={x:.3,z:-24.4,width:2.7,depth:1.9};export{i as a,a as i,n,s as o,r,o as t};

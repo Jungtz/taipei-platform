@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-Cp7Eh-39.js";import{t}from"./profile-B2kjDKTh.js";var n=n=>e(n,t,`新埔　신푸`);export{n as buildFixtures};

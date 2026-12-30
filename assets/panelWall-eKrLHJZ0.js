@@ -1,1 +1,0 @@
-import{i as e,r as t}from"./parts-DLK9ngjO.js";import{n}from"./shafts-39kNXyqI.js";var r=n(0xd9d4c2,.06),i=e(3947319,.8),a=.12;function o(e,n,o,s,c,l,u,d,f=r){let[p,m]=o<s?[o,s]:[s,o],h=(u+d)/2,g=c+l*a/2,_=(r,i,a,o)=>n===`x`?t(e,r,i,h,g,a,d-u,o):t(e,r,g,h,i,o,d-u,a);_(f,(p+m)/2,m-p,a);for(let e=p+1.2;e<m-.3;e+=1.2)_(i,e,.008,.128)}export{a as n,o as t};

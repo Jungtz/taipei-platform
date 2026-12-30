@@ -1,0 +1,1 @@
+import{t as e}from"./decay-CKv_xEp4.js";function t(t,n,r,i){let{low:a,floor:o,ceiling:s,hall:[c,l],mouth:u,bay:d,wallX:f,band:p,edge:m}=t;return e({holes:n.map(({through:e,...t})=>({...t,low:e?a-.1:s-.65})),low:a,hall:{floor:o,ceiling:s,wallX:Math.max(f,d?.x??0),from:c,to:l,mouth:u},band:{x:p.x,y:p.y0},brink:m,posts:r,seed:i})}export{t};
