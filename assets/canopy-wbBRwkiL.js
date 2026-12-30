@@ -1,1 +1,0 @@
-import{n as e}from"./canopy-6SiS1r_a.js";import{t}from"./profile-56czBexJ.js";var n=n=>e(n,t);export{n as buildCanopy};

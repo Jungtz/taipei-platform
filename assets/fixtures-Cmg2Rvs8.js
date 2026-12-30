@@ -1,0 +1,1 @@
+export{t as blue,n as board,r as buildFixtures,i as chip,a as columnGuides,o as evacuation,s as orange,c as paper,l as racks,u as red,d as screens,f as trainIcon,p as white,m as yellow}from"./fixtures-1JL0Xfec.js";
