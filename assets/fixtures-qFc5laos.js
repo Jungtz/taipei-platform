@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-Cql6a1k8.js";import{t}from"./profile-BkmR-yzL.js";var n=n=>e(n,t,`昆陽　쿤양`);export{n as buildFixtures};

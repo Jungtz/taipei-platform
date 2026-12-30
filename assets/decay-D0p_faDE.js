@@ -1,0 +1,1 @@
+import{t as e}from"./decay-a9qVB8Rz.js";import{n as t}from"./layout-C9BoMpdD.js";function n({gate:n,hall:r=5.4},i,a,o=[]){return e({holes:i.map(e=>({...e,low:t-.1})),low:t,hall:{floor:r,ceiling:r+3,wallX:0,from:0,to:0},band:{x:n-.12,y:2.14},brink:n,posts:o,seed:a})}export{n as t};

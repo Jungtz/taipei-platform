@@ -1,0 +1,1 @@
+import{t as e}from"./fittings-Cql6a1k8.js";import{t}from"./profile-C4y50na0.js";var n=n=>e(n,t,`亜東病院　야둥 병원`);export{n as buildFixtures};

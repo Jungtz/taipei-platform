@@ -1,1 +1,0 @@
-import{r as e}from"./concourse-Z2OfD5ir.js";import{t}from"./profile-sFZcm7gV.js";var n=n=>e(n,t);export{n as buildCanopy};

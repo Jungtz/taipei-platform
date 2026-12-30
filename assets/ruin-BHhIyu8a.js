@@ -1,0 +1,1 @@
+function e(e,t,n={}){return e.userData.ruin=t,Object.assign(e.userData,n),e}function t(t,n,r,i={}){for(let a of t.children.slice(n))a.userData.ruin||e(a,r,i)}function n(e,t){let n=[];return e.traverse(e=>{e.userData.ruin===t&&n.push(e)}),n}export{t as n,n as r,e as t};
